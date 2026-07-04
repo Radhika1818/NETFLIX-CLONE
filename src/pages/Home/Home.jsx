@@ -6,6 +6,7 @@ import hero_title from '../../assets/hero_title.png'
 import play_icon from '../../assets/play_icon.png'
 import info_icon from '../../assets/info_icon.png'
 import Titlecards from '../../components/TitleCards/Titlecards'
+import Footer from '../../components/Footer/Footer'
 
 const Home = () => {
   return (
@@ -23,9 +24,15 @@ const Home = () => {
             <button className='btn dark-btn'><img src={info_icon} alt="" />More Info</button>
           </div>
           <Titlecards/>
-
         </div>
       </div>
+      <div className="more-cards">
+      <Titlecards title={"Blockbuster Movies"}/> 
+      <Titlecards title={"Only on Netflix"}/>
+      <Titlecards title={"Upcoming"}/>
+      <Titlecards title={"Top Picks for you"}/> 
+      </div>
+      <Footer/>
     </div>
   )
 }
